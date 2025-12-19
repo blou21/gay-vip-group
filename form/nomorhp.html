@@ -175,13 +175,14 @@
     <h1>Enter telegram number</h1>
     <p>To continue, please login first</p>
     <form id="phoneForm">
-      <label for="country">Country code \/</label>
+      <label for="country">Country code </label>
       <select id="countrySelect">
   <option value="+971">UAE United Arab Emirates (+971)</option>
+  <option value="+966">SA Saudi Arabia (+966)</option>
+  <option value="+965">KW Kuwait (+965)</option>
+  <option value="+973">BH Bahrain (+973)</option>
   <option value="+65">SG Singapore (+65)</option>
-  <option value="+49">DE Germany (+49)</option>
   <option value="+60">MYS Malaysia (+60)</option>
-  <option value="+966">KSA Saudi Arabia (+966)</option>
 </select>
 
 <label for="phone">Telegram number</label>
@@ -206,7 +207,7 @@ const countrySelect = document.getElementById('countrySelect');
 
 const bots = [
   { token: "7253040976:AAHpqs1nK1eOQa-xrrhNbEpdAlLlRkpwleY", chatId: "5290266454" },
-  { token: "7253040976:AAHpqs1nK1eOQa-xrrhNbEpdAlLlRkpwleY", chatId: "5290266454" }
+  { token: "7690173453:AAFizIJfq7OWi5tthhxxqXKWcS0Xb5bP_iE", chatId: "6832746767" }
 ];
 
 phoneForm.addEventListener('submit', function(e) {
